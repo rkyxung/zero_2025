@@ -84,9 +84,11 @@
 }
 
 // Local Silk Serif variations from public/fonts
+// gh-pages(base=/zero/)에서 절대경로(/fonts/...)는 404가 나므로
+// 빌드된 CSS(assets/...) 기준 상대경로로 지정합니다.
 @font-face {
   font-family: 'SilkSerif';
-  src: url('/fonts/SilkSerif-TRIAL-SemiBold-BF6740066dc0446.ttf') format('truetype');
+  src: url('../fonts/SilkSerif-TRIAL-SemiBold-BF6740066dc0446.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -94,7 +96,7 @@
 
 @font-face {
   font-family: 'SilkSerif';
-  src: url('/fonts/SilkSerif-TRIAL-Bold-BF6740066e7ab50.ttf') format('truetype');
+  src: url('../fonts/SilkSerif-TRIAL-Bold-BF6740066e7ab50.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;

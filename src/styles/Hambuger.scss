@@ -97,11 +97,29 @@
     color: #ffffff;
     text-decoration: none;
     margin-left: 5vw;
-    transition: transform 0.2s ease, opacity 0.2s ease;
+    display: inline-block; /* 텍스트 길이만큼 밑줄 적용 */
+    transition: transform 0.2s ease, opacity 0.2s ease, color 0.2s ease;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -0.35em;
+      width: 0;
+      height: 2px;
+      background: #fff;
+      transition: width 0.35s ease-in-out;
+    }
   
     &:hover {
       transform: translateX(-0.2rem);
       opacity: 0.85;
+      color: #191718;
+
+      &::after {
+        width: 100%;
+      }
     }
   }
 }

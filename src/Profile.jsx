@@ -369,7 +369,7 @@ function Profile() {
         trigger: section.ref.current,
         start: 'top top',
         end: 'bottom bottom',
-        scrub: 1,
+        scrub: 0.3,
         onUpdate: (self) => {
           const progress = self.progress;
           const windowHeight = window.innerHeight;

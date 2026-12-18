@@ -33,7 +33,7 @@
       }
     
       .profile-img {
-        width: 22.45vw;
+        width: 23vw;
         height: auto;
         margin: 9.7vh 4vw;
         img {
@@ -46,7 +46,7 @@
       .resume {
         position: absolute;
         top: 35.5vh;
-        left: 29.5vw;
+        left: 30vw;
         color: #EFF0F1;
         @include pretendard-medium;
         font-size: 1vw;
@@ -74,7 +74,7 @@
       .tagline {
         position: absolute;
         bottom: 4vh;
-        left: 29.5vw;
+        left: 30vw;
         line-height: 1.6;
     
         div {
@@ -161,8 +161,9 @@
 
         .skill-section-left {
             width: 50vw;
-            height: 100vh;
-            padding: 80vh 4vw;
+            height: 100dvh;
+            padding: 0 4vw;
+            top: 29vh;
             position: relative;
             will-change: transform; // 패럴랙스 성능 최적화
             display: flex;
